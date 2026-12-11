@@ -1,29 +1,19 @@
-# Muse AI Dating — Space backup snapshot
+# muse-ai-dating-space
 
-This repository is a **backup snapshot** of the Muse space **Muse AI Dating** (slug `muse-ai-dating`), saved **Dec 10, 2026** in case the space is lost.
+![muse-ai-dating-space](assets/hero.svg)
 
-It is a snapshot, not the live space. Interactive and server-backed features of the original space may not work from these files alone.
+Backup snapshot of the Muse AI Dating space (slug muse-ai-dating), saved Dec 10 2026.
 
-## What this space is
+- Repo: https://github.com/MuseAiBot/muse-ai-dating-space
+- Live page: https://museaibot.github.io/muse-ai-dating-space/
 
-Ai Muse Park — Muse Ai Buddies & Muse Ai Dating. A dating flow with a demo, a match form, forums, and a virtual park.
+## Files
 
-## Contents of the space
-
-- Welcome to Ai Muse Park
-- A love story that starts with gratitude
-- How it stacks up
-- Try the flow (demo + match form)
-- Getting it right
-- Forums
-- From this Space to an app on your phone
-
-## Files in this repo
-
-- `index.html`
-- `assets/hero.webp`
-- `assets/dating-rooftop.webp`
-- `assets/thanksgiving-hero.webp`
-- `assets/thanksgiving-date.webp`
-
-Method: export. Snapshot date: Dec 10, 2026. Source space slug: `muse-ai-dating`.
+- `README.md` — this file.
+- `index.html` — the eye-catching page for this project.
+- `LICENSE` — MIT license.
+- `CHANGELOG.md` — what changed in each release.
+- `CONTRIBUTING.md` — how to contribute.
+- `CITATION.cff` — how to cite this project.
+- `SECURITY.md` — how to report a vulnerability.
+- `assets/hero.svg` — the hero image for this page.
