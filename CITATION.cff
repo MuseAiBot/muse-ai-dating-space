@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use muse-ai-dating-space, please cite it as below."
+type: software
+title: muse-ai-dating-space
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Backup snapshot of the Muse AI Dating space (slug muse-ai-dating), saved Dec 10 2026."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/muse-ai-dating-space"
+url: "https://museaibot.github.io/muse-ai-dating-space/"
+license: MIT
+keywords:
+  - museaiagent
+  - museaiagentic
+  - museaiagents
+  - museaibymeta
+  - museaichat
+  - museaicodes
+  - museaimeta
+  - museaimodel
