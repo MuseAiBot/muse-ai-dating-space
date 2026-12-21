@@ -2,7 +2,6 @@
 
 # muse-ai-dating-space
 
-![muse-ai-dating-space](assets/hero.svg)
 
 Backup snapshot of the Muse AI Dating space (slug muse-ai-dating), saved Dec 10 2026.
 
