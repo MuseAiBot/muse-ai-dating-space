@@ -17,4 +17,3 @@ Backup snapshot of the Muse AI Dating space (slug muse-ai-dating), saved Dec 10 
 - `CONTRIBUTING.md` — how to contribute.
 - `CITATION.cff` — how to cite this project.
 - `SECURITY.md` — how to report a vulnerability.
-- `assets/hero.svg` — the hero image for this page.
