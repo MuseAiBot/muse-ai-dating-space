@@ -1,3 +1,5 @@
+> Status: BACKUP SNAPSHOT, saved Dec 10, 2026 unless README says otherwise. Not live canonical.
+
 # muse-ai-dating-space
 
 ![muse-ai-dating-space](assets/hero.svg)
